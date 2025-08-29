@@ -6,7 +6,7 @@ import Home from './components/Home'
 import Cart from './components/Cart'
 import NotFound from './components/NotFound'
 import ProtectedRoute from './components/ProtectedRoute'
-import CartProvider from './context/CartProvider'   // ✅ new import
+import CartProvider from './context/CartProvider'
 import './App.css'
 
 class App extends Component {
