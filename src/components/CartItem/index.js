@@ -25,44 +25,45 @@ const CartItem = props => (
       }
 
       return (
-        <li className='cart-item' data-testid='cartItem'>
-          <img className='cart-product-image' src={image} alt={name} />
-          <div className='cart-item-details-container'>
-            <div className='cart-product-title-brand-container'>
-              <p className='cart-product-title'>{name}</p>
-              <p className='cart-product-brand'> {weight}</p>
+        <li className="cart-item" data-testid="cartItem">
+          <img className="cart-product-image" src={image} alt={name} />
+          <div className="cart-item-details-container">
+            <div className="cart-product-title-brand-container">
+              <p className="cart-product-title">{name}</p>
+              <p className="cart-product-brand"> {weight}</p>
               <p>{price}</p>
             </div>
-            <div className='cart-quantity-container'>
+            <div
+              className="cart-quantity-container"
+              data-testid="item-quantity"
+            >
               <button
-                type='button'
-                className='quantity-controller-button'
-                data-testid='decrement-quantity'
+                type="button"
+                className="quantity-controller-button"
+                data-testid="decrement-quantity"
                 onClick={onClickDecrement}
               >
                 -
               </button>
-              <p>{price * quantity}</p>
-              <p className='cart-quantity' data-testid='item-quantity'>
-                {quantity}
-              </p>
+              <p className="cart-quantity">{quantity}</p>
               <button
-                type='button'
-                className='quantity-controller-button'
-                data-testid='increment-quantity'
+                type="button"
+                className="quantity-controller-button"
+                data-testid="increment-quantity"
                 onClick={onClickIncrement}
               >
                 +
               </button>
             </div>
           </div>
+          {/* eslint-disable-next-line jsx-a11y/control-has-associated-label */}
           <button
-            className='delete-button'
-            type='button'
+            className="delete-button"
+            type="button"
             onClick={onRemoveCartItem}
-            data-testid='remove'
+            data-testid="remove"
           >
-            <AiFillCloseCircle color='#616E7C' size={20} />
+            <AiFillCloseCircle color="#616E7C" size={20} />
           </button>
         </li>
       )
